@@ -2,11 +2,11 @@ python-dotenv>=1.2.4
 flask>=2.3.3
 requests>=2.34.2
 # botocore (pulled in by boto3) requires python-dateutil<3.
-python-dateutil>=2.9.0.post0,<3
-gunicorn>=26.2.0
+python-dateutil>=4.0.0,<5
+gunicorn>=27.0.1
 tabulate>=0.10.0
 matplotlib>=3.11.2
 seaborn>=0.13.2
-pandas>=3.1.0
+pandas>=3.1.1
 numpy>=1.26.4
-boto3>=1.43.121
+boto3>=1.44.13
